@@ -1,0 +1,37 @@
+.descripcion {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.formula-info {
+  color: #d32f2f;
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.imagen-container {
+  text-align: center;
+  margin-bottom: 20px;
+
+  img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+  }
+}
+
+ion-button {
+  margin-top: 10px;
+}
+
+.resultado {
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-top: 15px;
+  color: #1976d2;
+}
